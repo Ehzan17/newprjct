@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo HTML Page</title>
+  <style>
+    /* Basic styling to make the demo look clean */
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    header {
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-bottom: 1.5rem;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    input[type="text"] {
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      width: 250px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Demo Page</h1>
+    <nav>
+      <a href="#about">About</a> | 
+      <a href="#features">Features</a> | 
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>About This Template</h2>
+      <p>This is a standard <strong>HTML5</strong> document. It includes semantic tags, embedded CSS for layout, and a small JavaScript snippet for interactivity.</p>
+    </section>
+
+    <section id="features" class="card">
+      <h2>Key Elements Included</h2>
+      <ul>
+        <li>Semantic tags (<code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>)</li>
+        <li>Responsive viewport meta tag</li>
+        <li>Interactive form and button</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Interactive Demo</h2>
+      <form onsubmit="handleGreet(event)">
+        <label for="nameInput">Enter your name:</label><br><br>
+        <input type="text" id="nameInput" placeholder="e.g., Alex" required>
+        <button type="submit">Say Hello</button>
+      </form>
+      <p id="greetingOutput" style="font-weight: bold; color: #007bff;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Demo Website. Built with HTML.</p>
+  </footer>
+
+  <script>
+    function handleGreet(event) {
+      event.preventDefault(); // Prevents the page from refreshing
+      const name = document.getElementById('nameInput').value;
+      document.getElementById('greetingOutput').textContent = `Hello, ${name}! Your HTML demo is working.`;
+    }
+  </script>
+
+</body>
+</html>
